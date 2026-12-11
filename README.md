@@ -11,6 +11,7 @@
 - 📝 Also I have Telegram Channel [@response418][channel] (Ukrainian)
 - 👁️ I'm co-owner [Charity Foundation "Let's see the Victory"][victory]
 - 🎓 Education: Software Architect @ Unit Factory (Ecole 42 Kyiv)
+- ☩ I'm retired Staff Sergeant of The Ukrainian Armed Forces
   
 ### Connect With Me
 
