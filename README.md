@@ -12,14 +12,6 @@
 - 👁️ I'm co-owner [Charity Foundation "Let's see the Victory"][victory]
 - 🎓 Education: Software Architect @ Unit Factory (Ecole 42 Kyiv)
 - ☩ I'm retired Staff Sergeant of The Ukrainian Armed Forces
-  
-### Connect With Me
-
-[<img align="left" alt="setnemo | LinkedIn" width="22px" src="https://raw.githubusercontent.com/setnemo/social-svg-icons/main/linkedin.svg" />][linkedin]
-
-##
-#### Icons from [setnemo/social-svg-icons][icons]
-
 
 [//]: <> (Links section)
 
@@ -28,6 +20,4 @@
 [cv]: https://github.com/setnemo/cv/blob/main/PHP_Pakhomov_CV.pdf
 [cv_actions]: https://github.com/setnemo/cv/blob/main/.github/workflows/main.yml
 [channel]: https://t.me/response418
-[linkedin]: https://linkedin.com/in/setnemo
-[icons]: https://github.com/setnemo/social-svg-icons
 [victory]: https://thevictory.org.ua/en
